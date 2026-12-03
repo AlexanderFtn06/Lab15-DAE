@@ -2,7 +2,7 @@
 from django.template import Context, Template
 
 _TEMPLATE = Template(
-    "<ul>{% for r in reviews %}<li><b>{{ r.user.username }}</b>: {{ r.comment|safe }}</li>{% endfor %}</ul>"
+    "<ul>{% for r in reviews %}<li><b>{{ r.user.username }}</b>: {{ r.comment }}</li>{% endfor %}</ul>"
 )
 
 
